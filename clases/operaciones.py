@@ -25,5 +25,19 @@ class Operaciones:
     
     def mostrarResultado(self):
         print(self.resultado)
-        
+
+    def restar(self):
+        self.resultado = "La resta de " + str(self.num1) + " - " + str(self.num2) + " es igula a " + str(self.num1 - self.num2)
+
+    def multiplicar(self):
+        self.resultado = "La multiplicacion de " + str(self.num1) + " x " + str(self.num2) + " es igula a " + str(self.num1 * self.num2)
+    
+    def dividir(self):
+        self.resultado = "La division de " + str(self.num1) + " / " + str(self.num2) + " es igula a " + str(self.num1 / self.num2)
+
+    def modulo(self):
+        self.resultado = "El modulo de " + str(self.num1) + " // " + str(self.num2) + " es igula a " + str(self.num1 % self.num2)
+    
+    
+
         
