@@ -1,3 +1,7 @@
+
+
+
+
 class Operaciones:
     def __init__(self):
         self.num1 = 0
