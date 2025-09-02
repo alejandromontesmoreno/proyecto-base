@@ -26,4 +26,9 @@ class Operaciones:
     def mostrarResultado(self):
         print(self.resultado)
         
-        
+    def multiplicar(self):
+        self.resultado = "La multiplicación de " + str(self.num1) + " * " + str(self.num2) + " es igual a " + str(self.num1 * self.num2)
+    def division(self):
+        self.resultado="La división de " + str(self.num1) + " / " + str(self.num2) + " es igual a " + str(self.num1 / self.num2)
+    def resta(self):
+        self.resultado="La resta de " + str(self.num1) + " - " + str(self.num2) + " es igual a " + str(self.num1 - self.num2)
